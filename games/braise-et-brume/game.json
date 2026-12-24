@@ -1,0 +1,21 @@
+{
+  "id": "braise-et-brume",
+  "name": "Braise et Brume",
+  "short": "Braise & Brume",
+  "genre": "Action-aventure",
+  "desc": "Rallume les lampadaires des îles brumeuses : donjons en blocs, gardiens, butin et histoire. Jeu solo, avec son propre mode en ligne.",
+  "emoji": "🔥",
+  "players": "1–2",
+  "multiplayer": false,
+  "direct": true,
+  "categories": [
+    "fun"
+  ],
+  "accent": "#E8552F",
+  "accentSoft": "#FFE6DC",
+  "version": "2.8",
+  "entry": "index.html",
+  "art": "art.svg",
+  "order": 40,
+  "author": "Biliba"
+}
