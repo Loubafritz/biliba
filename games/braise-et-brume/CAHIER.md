@@ -16,8 +16,8 @@ Objectif : un jeu plus agréable à jouer et plus beau. Chaque point est appliqu
 
 ## À faire (ordre de priorité)
 1. [x] Colonne de butin réduite de moitié (environ 4 unités au lieu de plus de 8), vérifiée par capture.
-2. Vérifier la lisibilité des chiffres de dégâts sur fond clair.
-3. Vérifier le repère de cible sur mobile (écran tactile).
-4. Notice Biliba : ajouter le coup de grâce et le repère de cible.
+2. [x] Chiffres de dégâts lisibles sur l'herbe (capture : « 40 » en orange, contour sombre).
+3. [x] Repère de cible visible en écran tactile (capture 844×390).
+4. [x] Notice Biliba : coup de grâce et repère de cible ajoutés (Biliba `cb6a186`).
 
 Règle : ne rien ajouter sans capture ou test qui le montre.
