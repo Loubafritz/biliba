@@ -41,6 +41,8 @@ Astuce : une esquive parfaite (glisser juste avant un coup) ralentit les ennemis
 Repères à l'écran :
 - **Glissade** brille quand elle est prête ; **Éclosion**, **Lucioles** et le Phare brillent quand tu as assez de flamme pour les lancer.
 - Un voile rouge sur les bords signale un gros coup (au moins 18 % de ta vie).
+- Un repère doré sous l'ennemi le plus proche (boss compris) montre ta cible.
+- Frapper un ennemi **étourdi** fait 50 % de dégâts en plus (« Coup de grâce ! »).
 
 ## Sauvegarde et réglages
 
