@@ -38,6 +38,10 @@ Les commandes s'affichent aussi en bas de l'écran pendant la partie.
 
 Astuce : une esquive parfaite (glisser juste avant un coup) ralentit les ennemis, et ta prochaine frappe fait plus de dégâts.
 
+Repères à l'écran :
+- **Glissade** brille quand elle est prête ; **Éclosion**, **Lucioles** et le Phare brillent quand tu as assez de flamme pour les lancer.
+- Un voile rouge sur les bords signale un gros coup (au moins 18 % de ta vie).
+
 ## Sauvegarde et réglages
 
 - La progression est sauvegardée **dans le navigateur** (localStorage) : elle reste sur cet appareil et ce navigateur.
