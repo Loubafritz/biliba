@@ -1,9 +1,19 @@
 <svg viewBox="0 0 280 160" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <style>
+    .bb-flamme{transform-origin:140px 30px;animation:bb-vacille 1.6s ease-in-out infinite alternate}
+    .bb-halo{transform-origin:140px 60px;animation:bb-respire 3.2s ease-in-out infinite}
+    .bb-brume{animation:bb-derive 9s ease-in-out infinite alternate}
+    @keyframes bb-vacille{0%{transform:scale(1,1) rotate(-2deg)}100%{transform:scale(.92,1.08) rotate(2deg)}}
+    @keyframes bb-respire{0%,100%{opacity:.16;transform:scale(.94)}50%{opacity:.34;transform:scale(1.06)}}
+    @keyframes bb-derive{0%{transform:translateX(-6px)}100%{transform:translateX(8px)}}
+    @media (prefers-reduced-motion:reduce){.bb-flamme,.bb-halo,.bb-brume{animation:none}}
+  </style>
   <rect width="280" height="160" fill="#1D2540"/>
+  <circle class="bb-halo" cx="140" cy="60" r="34" fill="#FFB347"/>
+  <path class="bb-brume" d="M-20 100 Q30 84 80 100 T180 100 T300 100 L300 160 L-20 160 Z" fill="#2F7A6E" opacity=".7"/>
   <path d="M-10 118 Q40 98 90 118 T190 118 T300 118 L300 160 L-10 160 Z" fill="#2F7A6E"/>
   <path d="M-10 136 Q60 124 120 136 T300 136 L300 160 L-10 160 Z" fill="#245E56"/>
   <rect x="128" y="48" width="24" height="60" rx="4" fill="#F1E6CF"/>
   <rect x="124" y="30" width="32" height="20" rx="4" fill="#E8552F"/>
-  <path d="M140 14 Q146 26 140 30 Q134 26 140 14 Z" fill="#FFB347"/>
-  <circle cx="140" cy="60" r="34" fill="#FFB347" opacity=".22"/>
+  <path class="bb-flamme" d="M140 14 Q146 26 140 30 Q134 26 140 14 Z" fill="#FFB347"/>
 </svg>
